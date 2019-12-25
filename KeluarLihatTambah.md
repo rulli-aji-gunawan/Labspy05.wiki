@@ -1,1 +1,1 @@
-![KeluarLihatTambah](https://user-images.githubusercontent.com/56189248/70880113-61b8af80-1ffa-11ea-9f17-9d1ea48b2a0f.png)
+![KeluarLihatTambah](https://user-images.githubusercontent.com/56189248/71428019-927ea000-26f0-11ea-80eb-296c62b73de1.png)
