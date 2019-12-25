@@ -1,1 +1,1 @@
-![OutputUbah](https://user-images.githubusercontent.com/56189248/70880979-967a3600-1ffd-11ea-9097-eaec469aa3b5.png)
+![OutputUbah](https://user-images.githubusercontent.com/56189248/71428907-67974a80-26f6-11ea-94b0-9ea181d3c58b.png)
