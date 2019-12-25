@@ -1,0 +1,1 @@
+![OutputHapus](https://user-images.githubusercontent.com/56189248/71429369-d8d7fd00-26f8-11ea-97a4-bb5cf3989e94.png)
