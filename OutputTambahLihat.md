@@ -1,1 +1,1 @@
-![Output1](https://user-images.githubusercontent.com/56189248/70880813-edcbd680-1ffc-11ea-9138-dfa33ec51eef.png)
+![OutputTambahLihat](https://user-images.githubusercontent.com/56189248/71428753-67e31600-26f5-11ea-940a-b3cd24e9a79c.png)
