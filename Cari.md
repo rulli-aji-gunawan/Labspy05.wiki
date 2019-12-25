@@ -1,1 +1,1 @@
-![Cari](https://user-images.githubusercontent.com/56189248/70880500-c1638a80-1ffb-11ea-9d19-207d853fb733.png)
+![Cari](https://user-images.githubusercontent.com/56189248/71428410-39fcd200-26f3-11ea-855f-5f0b4548fabf.png)
