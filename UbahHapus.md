@@ -1,1 +1,1 @@
-![UbahHapus](https://user-images.githubusercontent.com/56189248/70880294-076c1e80-1ffb-11ea-8b2c-580ac183a28c.png)
+![UbahHapus](https://user-images.githubusercontent.com/56189248/71428306-9a3f4400-26f2-11ea-84bf-9ae4758a0395.png)
